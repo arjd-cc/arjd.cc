@@ -1,0 +1,22 @@
+id: my-goal
+title: My New Learning Goal
+priority: 5
+status: planned
+target: What does "finished" look like? Exam, project, date...
+why: Why this matters to you.
+resources:
+  - name: Main textbook / course
+    url: https://example.com
+milestones:
+  - id: my-goal-part1
+    title: Part 1
+    items:
+      - id: mg-1-1
+        title: First thing to learn
+      - id: mg-1-2
+        title: Second thing to learn
+  - id: my-goal-part2
+    title: Part 2
+    items:
+      - id: mg-2-1
+        title: Third thing to learn

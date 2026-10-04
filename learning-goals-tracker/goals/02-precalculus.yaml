@@ -1,0 +1,244 @@
+id: precalc
+title: Precalculus (OpenStax Precalculus 2e)
+priority: 2
+status: active
+started: 2026-10-04
+target: 'Finish all 12 chapters, then move on to Calculus (goal: calculus).'
+why: Math foundation for calculus → linear algebra → probability/statistics, preparing for a PhD in data
+  science / AI without a math degree.
+method: 'Per section: read + work the examples yourself, then do the odd-numbered exercises (answers are
+  in the back). Mark the section done when you can do them without looking. Skip the refresher items you
+  already know with `track.py skip <id>`.'
+resources:
+  - name: OpenStax Precalculus 2e
+    url: https://openstax.org/details/books/precalculus-2e
+  - name: OpenStax College Algebra 2e (refresher)
+    url: https://openstax.org/details/books/college-algebra-2e
+  - name: Khan Academy Precalculus (extra practice)
+    url: https://www.khanacademy.org/math/precalculus
+  - name: Desmos graphing calculator
+    url: https://www.desmos.com/calculator
+milestones:
+  - id: pc-refresher
+    title: Optional algebra refresher (OpenStax College Algebra 2e, ch. 1–2)
+    items:
+      - id: alg-real-numbers
+        title: 'Real numbers: algebra essentials'
+      - id: alg-exponents
+        title: Exponents and scientific notation
+      - id: alg-radicals
+        title: Radicals and rational exponents
+      - id: alg-polynomials
+        title: Polynomials
+      - id: alg-factoring
+        title: Factoring polynomials
+      - id: alg-rational-expr
+        title: Rational expressions
+      - id: alg-equations
+        title: Equations & inequalities (linear, quadratic, absolute value)
+  - id: pc-ch01
+    title: Ch. 1 — Functions
+    items:
+      - id: pc-1.1
+        title: 1.1 Functions and Function Notation
+      - id: pc-1.2
+        title: 1.2 Domain and Range
+      - id: pc-1.3
+        title: 1.3 Rates of Change and Behavior of Graphs
+      - id: pc-1.4
+        title: 1.4 Composition of Functions
+      - id: pc-1.5
+        title: 1.5 Transformation of Functions
+      - id: pc-1.6
+        title: 1.6 Absolute Value Functions
+      - id: pc-1.7
+        title: 1.7 Inverse Functions
+      - id: pc-1-review
+        title: Ch. 1 review exercises + practice test
+  - id: pc-ch02
+    title: Ch. 2 — Linear Functions
+    items:
+      - id: pc-2.1
+        title: 2.1 Linear Functions
+      - id: pc-2.2
+        title: 2.2 Graphs of Linear Functions
+      - id: pc-2.3
+        title: 2.3 Modeling with Linear Functions
+      - id: pc-2.4
+        title: 2.4 Fitting Linear Models to Data
+      - id: pc-2-review
+        title: Ch. 2 review exercises + practice test
+  - id: pc-ch03
+    title: Ch. 3 — Polynomial and Rational Functions
+    items:
+      - id: pc-3.1
+        title: 3.1 Complex Numbers
+      - id: pc-3.2
+        title: 3.2 Quadratic Functions
+      - id: pc-3.3
+        title: 3.3 Power Functions and Polynomial Functions
+      - id: pc-3.4
+        title: 3.4 Graphs of Polynomial Functions
+      - id: pc-3.5
+        title: 3.5 Dividing Polynomials
+      - id: pc-3.6
+        title: 3.6 Zeros of Polynomial Functions
+      - id: pc-3.7
+        title: 3.7 Rational Functions
+      - id: pc-3.8
+        title: 3.8 Inverses and Radical Functions
+      - id: pc-3.9
+        title: 3.9 Modeling Using Variation
+      - id: pc-3-review
+        title: Ch. 3 review exercises + practice test
+  - id: pc-ch04
+    title: Ch. 4 — Exponential and Logarithmic Functions
+    items:
+      - id: pc-4.1
+        title: 4.1 Exponential Functions
+      - id: pc-4.2
+        title: 4.2 Graphs of Exponential Functions
+      - id: pc-4.3
+        title: 4.3 Logarithmic Functions
+      - id: pc-4.4
+        title: 4.4 Graphs of Logarithmic Functions
+      - id: pc-4.5
+        title: 4.5 Logarithmic Properties
+      - id: pc-4.6
+        title: 4.6 Exponential and Logarithmic Equations
+      - id: pc-4.7
+        title: 4.7 Exponential and Logarithmic Models
+      - id: pc-4.8
+        title: 4.8 Fitting Exponential Models to Data
+      - id: pc-4-review
+        title: Ch. 4 review exercises + practice test
+  - id: pc-ch05
+    title: Ch. 5 — Trigonometric Functions
+    items:
+      - id: pc-5.1
+        title: 5.1 Angles
+      - id: pc-5.2
+        title: '5.2 Unit Circle: Sine and Cosine Functions'
+      - id: pc-5.3
+        title: 5.3 The Other Trigonometric Functions
+      - id: pc-5.4
+        title: 5.4 Right Triangle Trigonometry
+      - id: pc-5-review
+        title: Ch. 5 review exercises + practice test
+  - id: pc-ch06
+    title: Ch. 6 — Periodic Functions
+    items:
+      - id: pc-6.1
+        title: 6.1 Graphs of the Sine and Cosine Functions
+      - id: pc-6.2
+        title: 6.2 Graphs of the Other Trigonometric Functions
+      - id: pc-6.3
+        title: 6.3 Inverse Trigonometric Functions
+      - id: pc-6-review
+        title: Ch. 6 review exercises + practice test
+  - id: pc-ch07
+    title: Ch. 7 — Trigonometric Identities and Equations
+    items:
+      - id: pc-7.1
+        title: 7.1 Solving Trigonometric Equations with Identities
+      - id: pc-7.2
+        title: 7.2 Sum and Difference Identities
+      - id: pc-7.3
+        title: 7.3 Double-Angle, Half-Angle, and Reduction Formulas
+      - id: pc-7.4
+        title: 7.4 Sum-to-Product and Product-to-Sum Formulas
+      - id: pc-7.5
+        title: 7.5 Solving Trigonometric Equations
+      - id: pc-7.6
+        title: 7.6 Modeling with Trigonometric Functions
+      - id: pc-7-review
+        title: Ch. 7 review exercises + practice test
+  - id: pc-ch08
+    title: Ch. 8 — Further Applications of Trigonometry
+    items:
+      - id: pc-8.1
+        title: '8.1 Non-right Triangles: Law of Sines'
+      - id: pc-8.2
+        title: '8.2 Non-right Triangles: Law of Cosines'
+      - id: pc-8.3
+        title: 8.3 Polar Coordinates
+      - id: pc-8.4
+        title: '8.4 Polar Coordinates: Graphs'
+      - id: pc-8.5
+        title: 8.5 Polar Form of Complex Numbers
+      - id: pc-8.6
+        title: 8.6 Parametric Equations
+      - id: pc-8.7
+        title: '8.7 Parametric Equations: Graphs'
+      - id: pc-8.8
+        title: 8.8 Vectors
+      - id: pc-8-review
+        title: Ch. 8 review exercises + practice test
+  - id: pc-ch09
+    title: Ch. 9 — Systems of Equations and Inequalities
+    items:
+      - id: pc-9.1
+        title: '9.1 Systems of Linear Equations: Two Variables'
+      - id: pc-9.2
+        title: '9.2 Systems of Linear Equations: Three Variables'
+      - id: pc-9.3
+        title: '9.3 Systems of Nonlinear Equations and Inequalities: Two Variables'
+      - id: pc-9.4
+        title: 9.4 Partial Fractions
+      - id: pc-9.5
+        title: 9.5 Matrices and Matrix Operations
+      - id: pc-9.6
+        title: 9.6 Solving Systems with Gaussian Elimination
+      - id: pc-9.7
+        title: 9.7 Solving Systems with Inverses
+      - id: pc-9.8
+        title: 9.8 Solving Systems with Cramer's Rule
+      - id: pc-9-review
+        title: Ch. 9 review exercises + practice test
+  - id: pc-ch10
+    title: Ch. 10 — Analytic Geometry
+    items:
+      - id: pc-10.1
+        title: 10.1 The Ellipse
+      - id: pc-10.2
+        title: 10.2 The Hyperbola
+      - id: pc-10.3
+        title: 10.3 The Parabola
+      - id: pc-10.4
+        title: 10.4 Rotation of Axes
+      - id: pc-10.5
+        title: 10.5 Conic Sections in Polar Coordinates
+      - id: pc-10-review
+        title: Ch. 10 review exercises + practice test
+  - id: pc-ch11
+    title: Ch. 11 — Sequences, Probability, and Counting Theory
+    items:
+      - id: pc-11.1
+        title: 11.1 Sequences and Their Notations
+      - id: pc-11.2
+        title: 11.2 Arithmetic Sequences
+      - id: pc-11.3
+        title: 11.3 Geometric Sequences
+      - id: pc-11.4
+        title: 11.4 Series and Their Notations
+      - id: pc-11.5
+        title: 11.5 Counting Principles
+      - id: pc-11.6
+        title: 11.6 Binomial Theorem
+      - id: pc-11.7
+        title: 11.7 Probability
+      - id: pc-11-review
+        title: Ch. 11 review exercises + practice test
+  - id: pc-ch12
+    title: Ch. 12 — Introduction to Calculus
+    items:
+      - id: pc-12.1
+        title: '12.1 Finding Limits: Numerical and Graphical Approaches'
+      - id: pc-12.2
+        title: '12.2 Finding Limits: Properties of Limits'
+      - id: pc-12.3
+        title: 12.3 Continuity
+      - id: pc-12.4
+        title: 12.4 Derivatives
+      - id: pc-12-review
+        title: Ch. 12 review exercises + practice test

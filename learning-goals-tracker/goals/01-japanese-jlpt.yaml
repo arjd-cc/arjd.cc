@@ -1,0 +1,375 @@
+id: jlpt
+title: Japanese — JLPT N5 → N4
+priority: 1
+status: active
+started: 2026-10-04
+target: Pass JLPT N5, then N4. Tests run twice a year (usually the first Sunday of July and of December)
+  — pick a sitting and register early.
+why: Structured path to real Japanese ability; Genki I ≈ N5, Genki I + II ≈ N4.
+resources:
+  - name: Genki I (3rd ed.) textbook + workbook
+    url: https://genki3.japantimes.co.jp/en/
+  - name: Genki II (3rd ed.) textbook + workbook
+    url: https://genki3.japantimes.co.jp/en/
+  - name: Genki Study Resources (free drills)
+    url: https://sethclydesdale.github.io/genki-study-resources/
+  - name: JLPT official site (sample questions, dates)
+    url: https://www.jlpt.jp/e/
+  - name: Anki (spaced repetition)
+    url: https://apps.ankiweb.net/
+milestones:
+  - id: jlpt-foundations
+    title: Foundations
+    items:
+      - id: kana-hiragana
+        title: Hiragana — read & write fluently
+        status: done
+        done_on: 2026-10-04
+      - id: kana-katakana
+        title: Katakana — read & write fluently
+        status: done
+        done_on: 2026-10-04
+      - id: jp-srs-setup
+        title: Set up SRS deck (Anki) with a daily review habit
+      - id: jp-greetings
+        title: 'Genki I intro: greetings, numbers, time, telephone numbers'
+      - id: jp-kanji-baseline
+        title: 'Baseline: list the kanji/vocab you already know so you can skip them in SRS'
+  - id: genki-1
+    title: Genki I — Lessons 1–12 (≈ N5)
+    items:
+      - id: g1-l01-vocab
+        title: 'L1 New Friends: vocabulary (add to SRS)'
+      - id: g1-l01-grammar
+        title: 'L1: grammar notes + textbook practice'
+      - id: g1-l01-dialogue
+        title: 'L1: dialogue — listen, shadow, read aloud'
+      - id: g1-l01-workbook
+        title: 'L1: workbook (会話・文法 section)'
+      - id: g1-l01-yomikaki
+        title: 'L1 読み書き: hiragana'
+        status: done
+        done_on: 2026-10-04
+        notes: Already known before starting Genki.
+      - id: g1-l01-review
+        title: 'L1: self-quiz / review before moving on'
+      - id: g1-l02-vocab
+        title: 'L2 Shopping: vocabulary (add to SRS)'
+      - id: g1-l02-grammar
+        title: 'L2: grammar notes + textbook practice'
+      - id: g1-l02-dialogue
+        title: 'L2: dialogue — listen, shadow, read aloud'
+      - id: g1-l02-workbook
+        title: 'L2: workbook (会話・文法 section)'
+      - id: g1-l02-yomikaki
+        title: 'L2 読み書き: katakana'
+        status: done
+        done_on: 2026-10-04
+        notes: Already known before starting Genki.
+      - id: g1-l02-review
+        title: 'L2: self-quiz / review before moving on'
+      - id: g1-l03-vocab
+        title: 'L3 Making a Date: vocabulary (add to SRS)'
+      - id: g1-l03-grammar
+        title: 'L3: grammar notes + textbook practice'
+      - id: g1-l03-dialogue
+        title: 'L3: dialogue — listen, shadow, read aloud'
+      - id: g1-l03-workbook
+        title: 'L3: workbook (会話・文法 section)'
+      - id: g1-l03-yomikaki
+        title: 'L3 読み書き: kanji + reading passage + workbook'
+      - id: g1-l03-review
+        title: 'L3: self-quiz / review before moving on'
+      - id: g1-l04-vocab
+        title: 'L4 The First Date: vocabulary (add to SRS)'
+      - id: g1-l04-grammar
+        title: 'L4: grammar notes + textbook practice'
+      - id: g1-l04-dialogue
+        title: 'L4: dialogue — listen, shadow, read aloud'
+      - id: g1-l04-workbook
+        title: 'L4: workbook (会話・文法 section)'
+      - id: g1-l04-yomikaki
+        title: 'L4 読み書き: kanji + reading passage + workbook'
+      - id: g1-l04-review
+        title: 'L4: self-quiz / review before moving on'
+      - id: g1-l05-vocab
+        title: 'L5 A Trip to Okinawa: vocabulary (add to SRS)'
+      - id: g1-l05-grammar
+        title: 'L5: grammar notes + textbook practice'
+      - id: g1-l05-dialogue
+        title: 'L5: dialogue — listen, shadow, read aloud'
+      - id: g1-l05-workbook
+        title: 'L5: workbook (会話・文法 section)'
+      - id: g1-l05-yomikaki
+        title: 'L5 読み書き: kanji + reading passage + workbook'
+      - id: g1-l05-review
+        title: 'L5: self-quiz / review before moving on'
+      - id: g1-l06-vocab
+        title: 'L6 A Day in Robert''s Life: vocabulary (add to SRS)'
+      - id: g1-l06-grammar
+        title: 'L6: grammar notes + textbook practice'
+      - id: g1-l06-dialogue
+        title: 'L6: dialogue — listen, shadow, read aloud'
+      - id: g1-l06-workbook
+        title: 'L6: workbook (会話・文法 section)'
+      - id: g1-l06-yomikaki
+        title: 'L6 読み書き: kanji + reading passage + workbook'
+      - id: g1-l06-review
+        title: 'L6: self-quiz / review before moving on'
+      - id: g1-l07-vocab
+        title: 'L7 Family Picture: vocabulary (add to SRS)'
+      - id: g1-l07-grammar
+        title: 'L7: grammar notes + textbook practice'
+      - id: g1-l07-dialogue
+        title: 'L7: dialogue — listen, shadow, read aloud'
+      - id: g1-l07-workbook
+        title: 'L7: workbook (会話・文法 section)'
+      - id: g1-l07-yomikaki
+        title: 'L7 読み書き: kanji + reading passage + workbook'
+      - id: g1-l07-review
+        title: 'L7: self-quiz / review before moving on'
+      - id: g1-l08-vocab
+        title: 'L8 Barbecue: vocabulary (add to SRS)'
+      - id: g1-l08-grammar
+        title: 'L8: grammar notes + textbook practice'
+      - id: g1-l08-dialogue
+        title: 'L8: dialogue — listen, shadow, read aloud'
+      - id: g1-l08-workbook
+        title: 'L8: workbook (会話・文法 section)'
+      - id: g1-l08-yomikaki
+        title: 'L8 読み書き: kanji + reading passage + workbook'
+      - id: g1-l08-review
+        title: 'L8: self-quiz / review before moving on'
+      - id: g1-l09-vocab
+        title: 'L9 Kabuki: vocabulary (add to SRS)'
+      - id: g1-l09-grammar
+        title: 'L9: grammar notes + textbook practice'
+      - id: g1-l09-dialogue
+        title: 'L9: dialogue — listen, shadow, read aloud'
+      - id: g1-l09-workbook
+        title: 'L9: workbook (会話・文法 section)'
+      - id: g1-l09-yomikaki
+        title: 'L9 読み書き: kanji + reading passage + workbook'
+      - id: g1-l09-review
+        title: 'L9: self-quiz / review before moving on'
+      - id: g1-l10-vocab
+        title: 'L10 Winter Vacation Plans: vocabulary (add to SRS)'
+      - id: g1-l10-grammar
+        title: 'L10: grammar notes + textbook practice'
+      - id: g1-l10-dialogue
+        title: 'L10: dialogue — listen, shadow, read aloud'
+      - id: g1-l10-workbook
+        title: 'L10: workbook (会話・文法 section)'
+      - id: g1-l10-yomikaki
+        title: 'L10 読み書き: kanji + reading passage + workbook'
+      - id: g1-l10-review
+        title: 'L10: self-quiz / review before moving on'
+      - id: g1-l11-vocab
+        title: 'L11 After the Vacation: vocabulary (add to SRS)'
+      - id: g1-l11-grammar
+        title: 'L11: grammar notes + textbook practice'
+      - id: g1-l11-dialogue
+        title: 'L11: dialogue — listen, shadow, read aloud'
+      - id: g1-l11-workbook
+        title: 'L11: workbook (会話・文法 section)'
+      - id: g1-l11-yomikaki
+        title: 'L11 読み書き: kanji + reading passage + workbook'
+      - id: g1-l11-review
+        title: 'L11: self-quiz / review before moving on'
+      - id: g1-l12-vocab
+        title: 'L12 Feeling Ill: vocabulary (add to SRS)'
+      - id: g1-l12-grammar
+        title: 'L12: grammar notes + textbook practice'
+      - id: g1-l12-dialogue
+        title: 'L12: dialogue — listen, shadow, read aloud'
+      - id: g1-l12-workbook
+        title: 'L12: workbook (会話・文法 section)'
+      - id: g1-l12-yomikaki
+        title: 'L12 読み書き: kanji + reading passage + workbook'
+      - id: g1-l12-review
+        title: 'L12: self-quiz / review before moving on'
+  - id: jlpt-n5
+    title: JLPT N5 exam prep
+    items:
+      - id: n5-vocab-list
+        title: Go through a full N5 vocabulary list; SRS the gaps
+      - id: n5-kanji-list
+        title: Go through the N5 kanji list; SRS the gaps
+      - id: n5-grammar-list
+        title: Check off a N5 grammar list against Genki coverage
+      - id: n5-listening
+        title: 'N5 listening practice (aim: 20+ hours total)'
+      - id: n5-reading
+        title: N5 graded readers / reading practice
+      - id: n5-sample
+        title: Do the official JLPT N5 sample questions (jlpt.jp)
+      - id: n5-mock-1
+        title: 'Timed N5 mock test #1 — note weak areas'
+      - id: n5-mock-2
+        title: 'Timed N5 mock test #2 — target ≥ 60% per section'
+      - id: n5-register
+        title: Register for a JLPT N5 sitting (check local test site deadlines)
+      - id: n5-exam
+        title: Sit the JLPT N5 exam
+      - id: n5-pass
+        title: 'Receive result: N5 passed 🎌'
+  - id: genki-2
+    title: Genki II — Lessons 13–23 (≈ N4)
+    items:
+      - id: g2-l13-vocab
+        title: 'L13 Looking for a Part-time Job: vocabulary (add to SRS)'
+      - id: g2-l13-grammar
+        title: 'L13: grammar notes + textbook practice'
+      - id: g2-l13-dialogue
+        title: 'L13: dialogue — listen, shadow, read aloud'
+      - id: g2-l13-workbook
+        title: 'L13: workbook (会話・文法 section)'
+      - id: g2-l13-yomikaki
+        title: 'L13 読み書き: kanji + reading passage + workbook'
+      - id: g2-l13-review
+        title: 'L13: self-quiz / review before moving on'
+      - id: g2-l14-vocab
+        title: 'L14 Valentine''s Day: vocabulary (add to SRS)'
+      - id: g2-l14-grammar
+        title: 'L14: grammar notes + textbook practice'
+      - id: g2-l14-dialogue
+        title: 'L14: dialogue — listen, shadow, read aloud'
+      - id: g2-l14-workbook
+        title: 'L14: workbook (会話・文法 section)'
+      - id: g2-l14-yomikaki
+        title: 'L14 読み書き: kanji + reading passage + workbook'
+      - id: g2-l14-review
+        title: 'L14: self-quiz / review before moving on'
+      - id: g2-l15-vocab
+        title: 'L15 A Trip to Nagano: vocabulary (add to SRS)'
+      - id: g2-l15-grammar
+        title: 'L15: grammar notes + textbook practice'
+      - id: g2-l15-dialogue
+        title: 'L15: dialogue — listen, shadow, read aloud'
+      - id: g2-l15-workbook
+        title: 'L15: workbook (会話・文法 section)'
+      - id: g2-l15-yomikaki
+        title: 'L15 読み書き: kanji + reading passage + workbook'
+      - id: g2-l15-review
+        title: 'L15: self-quiz / review before moving on'
+      - id: g2-l16-vocab
+        title: 'L16 Lost and Found: vocabulary (add to SRS)'
+      - id: g2-l16-grammar
+        title: 'L16: grammar notes + textbook practice'
+      - id: g2-l16-dialogue
+        title: 'L16: dialogue — listen, shadow, read aloud'
+      - id: g2-l16-workbook
+        title: 'L16: workbook (会話・文法 section)'
+      - id: g2-l16-yomikaki
+        title: 'L16 読み書き: kanji + reading passage + workbook'
+      - id: g2-l16-review
+        title: 'L16: self-quiz / review before moving on'
+      - id: g2-l17-vocab
+        title: 'L17 Grumble and Gossip: vocabulary (add to SRS)'
+      - id: g2-l17-grammar
+        title: 'L17: grammar notes + textbook practice'
+      - id: g2-l17-dialogue
+        title: 'L17: dialogue — listen, shadow, read aloud'
+      - id: g2-l17-workbook
+        title: 'L17: workbook (会話・文法 section)'
+      - id: g2-l17-yomikaki
+        title: 'L17 読み書き: kanji + reading passage + workbook'
+      - id: g2-l17-review
+        title: 'L17: self-quiz / review before moving on'
+      - id: g2-l18-vocab
+        title: 'L18 John''s Part-time Job: vocabulary (add to SRS)'
+      - id: g2-l18-grammar
+        title: 'L18: grammar notes + textbook practice'
+      - id: g2-l18-dialogue
+        title: 'L18: dialogue — listen, shadow, read aloud'
+      - id: g2-l18-workbook
+        title: 'L18: workbook (会話・文法 section)'
+      - id: g2-l18-yomikaki
+        title: 'L18 読み書き: kanji + reading passage + workbook'
+      - id: g2-l18-review
+        title: 'L18: self-quiz / review before moving on'
+      - id: g2-l19-vocab
+        title: 'L19 Meeting the Boss: vocabulary (add to SRS)'
+      - id: g2-l19-grammar
+        title: 'L19: grammar notes + textbook practice'
+      - id: g2-l19-dialogue
+        title: 'L19: dialogue — listen, shadow, read aloud'
+      - id: g2-l19-workbook
+        title: 'L19: workbook (会話・文法 section)'
+      - id: g2-l19-yomikaki
+        title: 'L19 読み書き: kanji + reading passage + workbook'
+      - id: g2-l19-review
+        title: 'L19: self-quiz / review before moving on'
+      - id: g2-l20-vocab
+        title: 'L20 Mary Goes Shopping: vocabulary (add to SRS)'
+      - id: g2-l20-grammar
+        title: 'L20: grammar notes + textbook practice'
+      - id: g2-l20-dialogue
+        title: 'L20: dialogue — listen, shadow, read aloud'
+      - id: g2-l20-workbook
+        title: 'L20: workbook (会話・文法 section)'
+      - id: g2-l20-yomikaki
+        title: 'L20 読み書き: kanji + reading passage + workbook'
+      - id: g2-l20-review
+        title: 'L20: self-quiz / review before moving on'
+      - id: g2-l21-vocab
+        title: 'L21 Burglar: vocabulary (add to SRS)'
+      - id: g2-l21-grammar
+        title: 'L21: grammar notes + textbook practice'
+      - id: g2-l21-dialogue
+        title: 'L21: dialogue — listen, shadow, read aloud'
+      - id: g2-l21-workbook
+        title: 'L21: workbook (会話・文法 section)'
+      - id: g2-l21-yomikaki
+        title: 'L21 読み書き: kanji + reading passage + workbook'
+      - id: g2-l21-review
+        title: 'L21: self-quiz / review before moving on'
+      - id: g2-l22-vocab
+        title: 'L22 Education Mama: vocabulary (add to SRS)'
+      - id: g2-l22-grammar
+        title: 'L22: grammar notes + textbook practice'
+      - id: g2-l22-dialogue
+        title: 'L22: dialogue — listen, shadow, read aloud'
+      - id: g2-l22-workbook
+        title: 'L22: workbook (会話・文法 section)'
+      - id: g2-l22-yomikaki
+        title: 'L22 読み書き: kanji + reading passage + workbook'
+      - id: g2-l22-review
+        title: 'L22: self-quiz / review before moving on'
+      - id: g2-l23-vocab
+        title: 'L23 Good-bye: vocabulary (add to SRS)'
+      - id: g2-l23-grammar
+        title: 'L23: grammar notes + textbook practice'
+      - id: g2-l23-dialogue
+        title: 'L23: dialogue — listen, shadow, read aloud'
+      - id: g2-l23-workbook
+        title: 'L23: workbook (会話・文法 section)'
+      - id: g2-l23-yomikaki
+        title: 'L23 読み書き: kanji + reading passage + workbook'
+      - id: g2-l23-review
+        title: 'L23: self-quiz / review before moving on'
+  - id: jlpt-n4
+    title: JLPT N4 exam prep
+    items:
+      - id: n4-vocab-list
+        title: Go through a full N4 vocabulary list; SRS the gaps
+      - id: n4-kanji-list
+        title: Go through the N4 kanji list; SRS the gaps
+      - id: n4-grammar-list
+        title: Check off a N4 grammar list against Genki coverage
+      - id: n4-listening
+        title: 'N4 listening practice (aim: 20+ hours total)'
+      - id: n4-reading
+        title: N4 graded readers / reading practice
+      - id: n4-sample
+        title: Do the official JLPT N4 sample questions (jlpt.jp)
+      - id: n4-mock-1
+        title: 'Timed N4 mock test #1 — note weak areas'
+      - id: n4-mock-2
+        title: 'Timed N4 mock test #2 — target ≥ 60% per section'
+      - id: n4-register
+        title: Register for a JLPT N4 sitting (check local test site deadlines)
+      - id: n4-exam
+        title: Sit the JLPT N4 exam
+      - id: n4-pass
+        title: 'Receive result: N4 passed 🎌'

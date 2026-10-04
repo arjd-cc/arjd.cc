@@ -1,0 +1,66 @@
+id: calculus
+title: Calculus I–III (OpenStax Calculus Vol. 1–3)
+priority: 3
+status: planned
+target: Single- and multivariable calculus — the core of ML optimization (gradients, Jacobians).
+notes: Chapter-level for now. When you start a volume, break chapters into sections like the precalculus
+  file.
+resources:
+  - name: OpenStax Calculus Vol. 1
+    url: https://openstax.org/details/books/calculus-volume-1
+  - name: OpenStax Calculus Vol. 2
+    url: https://openstax.org/details/books/calculus-volume-2
+  - name: OpenStax Calculus Vol. 3
+    url: https://openstax.org/details/books/calculus-volume-3
+  - name: 3Blue1Brown — Essence of Calculus
+    url: https://www.3blue1brown.com/topics/calculus
+milestones:
+  - id: calc-v1
+    title: Calculus Volume 1
+    items:
+      - id: calc-v1-ch1
+        title: Ch. 1 Functions and Graphs
+      - id: calc-v1-ch2
+        title: Ch. 2 Limits
+      - id: calc-v1-ch3
+        title: Ch. 3 Derivatives
+      - id: calc-v1-ch4
+        title: Ch. 4 Applications of Derivatives
+      - id: calc-v1-ch5
+        title: Ch. 5 Integration
+      - id: calc-v1-ch6
+        title: Ch. 6 Applications of Integration
+  - id: calc-v2
+    title: Calculus Volume 2
+    items:
+      - id: calc-v2-ch1
+        title: Ch. 1 Integration
+      - id: calc-v2-ch2
+        title: Ch. 2 Applications of Integration
+      - id: calc-v2-ch3
+        title: Ch. 3 Techniques of Integration
+      - id: calc-v2-ch4
+        title: Ch. 4 Introduction to Differential Equations
+      - id: calc-v2-ch5
+        title: Ch. 5 Sequences and Series
+      - id: calc-v2-ch6
+        title: Ch. 6 Power Series
+      - id: calc-v2-ch7
+        title: Ch. 7 Parametric Equations and Polar Coordinates
+  - id: calc-v3
+    title: Calculus Volume 3
+    items:
+      - id: calc-v3-ch1
+        title: Ch. 1 Parametric Equations and Polar Coordinates
+      - id: calc-v3-ch2
+        title: Ch. 2 Vectors in Space
+      - id: calc-v3-ch3
+        title: Ch. 3 Vector-Valued Functions
+      - id: calc-v3-ch4
+        title: Ch. 4 Differentiation of Functions of Several Variables
+      - id: calc-v3-ch5
+        title: Ch. 5 Multiple Integration
+      - id: calc-v3-ch6
+        title: Ch. 6 Vector Calculus
+      - id: calc-v3-ch7
+        title: Ch. 7 Second-Order Differential Equations

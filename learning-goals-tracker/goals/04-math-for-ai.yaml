@@ -1,0 +1,95 @@
+id: math-ai
+title: Math for AI / Data Science PhD prep
+priority: 4
+status: planned
+target: Linear algebra, probability, statistics and optimization at the level expected in a DS/AI PhD
+  program.
+notes: Topic-level roadmap. Refine into chapters/lectures when you pick the exact resource.
+resources:
+  - name: MIT 18.06 Linear Algebra (Gilbert Strang, OCW)
+    url: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+  - name: 3Blue1Brown — Essence of Linear Algebra
+    url: https://www.3blue1brown.com/topics/linear-algebra
+  - name: Introduction to Probability — Blitzstein & Hwang (Stat 110, free)
+    url: https://projects.iq.harvard.edu/stat110
+  - name: OpenStax Introductory Statistics 2e
+    url: https://openstax.org/details/books/introductory-statistics-2e
+  - name: Mathematics for Machine Learning — Deisenroth, Faisal, Ong (free)
+    url: https://mml-book.github.io/
+milestones:
+  - id: linalg
+    title: Linear algebra
+    items:
+      - id: la-systems
+        title: Linear systems & Gaussian elimination
+      - id: la-matrices
+        title: Matrix operations, inverses, LU
+      - id: la-spaces
+        title: Vector spaces, subspaces, rank, the four fundamental subspaces
+      - id: la-orthogonality
+        title: Orthogonality, projections, least squares, Gram–Schmidt / QR
+      - id: la-determinants
+        title: Determinants
+      - id: la-eigen
+        title: Eigenvalues, eigenvectors, diagonalization
+      - id: la-symmetric
+        title: Symmetric & positive-definite matrices
+      - id: la-svd
+        title: Singular value decomposition & PCA
+      - id: la-transformations
+        title: Linear transformations & change of basis
+  - id: probability
+    title: Probability
+    items:
+      - id: prob-counting
+        title: Counting & naive probability
+      - id: prob-conditional
+        title: Conditional probability & Bayes' rule
+      - id: prob-rvs
+        title: Discrete random variables & distributions
+      - id: prob-expectation
+        title: Expectation & variance
+      - id: prob-continuous
+        title: Continuous random variables (Normal, Exponential, Uniform)
+      - id: prob-joint
+        title: Joint, marginal & conditional distributions; covariance
+      - id: prob-transform
+        title: Transformations of random variables
+      - id: prob-cond-exp
+        title: Conditional expectation
+      - id: prob-limits
+        title: Inequalities, LLN & Central Limit Theorem
+      - id: prob-markov
+        title: Markov chains
+  - id: statistics
+    title: Statistics
+    items:
+      - id: stat-descriptive
+        title: Descriptive statistics & visualization
+      - id: stat-sampling
+        title: Sampling distributions
+      - id: stat-estimation
+        title: Point estimation, MLE, confidence intervals
+      - id: stat-testing
+        title: Hypothesis testing & p-values
+      - id: stat-regression
+        title: Linear regression (from the statistics side)
+      - id: stat-bayesian
+        title: Intro Bayesian inference
+  - id: mml
+    title: Mathematics for Machine Learning (book)
+    items:
+      - id: mml-vector-calc
+        title: 'Vector calculus: gradients, Jacobians, backprop'
+      - id: mml-matrix-decomp
+        title: Matrix decompositions
+      - id: mml-optimization
+        title: 'Continuous optimization: gradient descent, constrained optimization, convexity'
+      - id: mml-linreg
+        title: 'Application: linear regression'
+      - id: mml-pca
+        title: 'Application: PCA'
+      - id: mml-gmm
+        title: 'Application: Gaussian mixture models'
+      - id: mml-svm
+        title: 'Application: support vector machines'
