@@ -1,0 +1,15 @@
+title: Introducing Voice AI: Free private TTS and STT Tools
+date: 2026-05-25T09:00:00+08:00
+path: /2026/05/introducing-voice-ai-free-private-tts.html
+
+I am excited to announce the launch of a new utility sub-platform built to simplify audio workflows: <strong><a href="https://voice.arjd.cc">voice.arjd.cc</a></strong>.
+
+Unlike the text-heavy main site, this workspace is a dedicated, fully responsive toolset designed to provide high-quality <strong>Text-to-Speech (TTS)</strong> and <strong>Speech-to-Text (STT)</strong> services directly in your browser — completely for free.
+
+<div class="cards stack"><div class="card"><h3>🎙️ Text-to-Speech (TTS)</h3><p>Convert written articles, documents, or custom scripts into clean, natural-sounding spoken audio. Ideal for generating voiceovers, listening to long documents on the go, or creating accessible content formats.</p></div><div class="card"><h3>📝 Speech-to-Text (STT)</h3><p>Quickly transcribe audio files, interviews, or spoken notes into accurate, readable text. Designed to save you hours of manual transcription work with minimal effort.</p></div></div>
+
+<strong>No registration, no hidden credits, no limits.</strong> Just open the page, drop your text or audio file, and process it immediately.
+
+This project was built to address the need for straightforward, highly optimized utility tools without the typical registration walls or cluttered subscription designs found on standard web applications.
+
+<div class="cta"><a href="https://voice.arjd.cc">Try the tools at voice.arjd.cc</a></div>

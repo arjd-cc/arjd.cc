@@ -1,0 +1,35 @@
+title: Novel Genie, v1 beta, is out
+date: 2026-06-14T09:00:00+08:00
+path: /2026/06/novel-genie-v1-beta-is-out.html
+
+There's a particular kind of stuck that has nothing to do with talent. You have the story. You know it exists somewhere — the premise, the characters, the feeling of it. What you don't have is a clear enough picture of the whole thing to actually begin. So you rewrite the first chapter. Then rewrite it again. Months pass.
+
+I built Novel Genie for that problem. Version 1 is now in beta and open for use.
+
+---
+
+## Two Things It Gives You
+
+Feed it your premise — genre, central conflict, a rough sense of your characters — and it produces two documents:
+
+<div class="cards"><div class="card"><div class="card-label">Output 01</div><div class="card-title">Three-Act Plot Summary</div><p>A full story structure document — logline, theme, setting, character profiles with wants and flaws, then a narrative overview and scene descriptions for each act.</p></div><div class="card"><div class="card-label">Output 02</div><div class="card-title">50,000 – 80,000 Word Zero-Draft</div><p>A complete rough pass through the story — from opening to ending — built directly from the structure above.</p></div></div>
+
+<div class="callout"><div><div class="card-label">Access</div><p>Requires an account. Access is tiered by subscription, with the option to top up credits on top of your plan when you need more generations.</p></div><a href="https://novel.arjd.cc">novel.arjd.cc ↗</a></div>
+
+---
+
+## Why a Zero Draft
+
+Most writing advice tells you to outline before you draft. What it doesn't tell you is that outlines often lie — they look logical on paper and fall apart the moment you try to write the actual scenes. A zero draft is different. It's a fast, rough, complete pass through the story: not good prose, but real story momentum, from opening to ending, with all the structural problems visible and concrete rather than hidden in an outline's clean bullet points.
+
+With that in hand, the real writing changes. You're no longer discovering the story and trying to write it at the same time. You know where the weight falls, where the pacing breaks, where a character's logic stops holding. You can write toward something instead of into the unknown.
+
+---
+
+## Who It's For
+
+It's most useful to writers who have spent months circling the same premise and can't break through to a complete draft. Seeing your own story structured and roughed out in full — however imperfectly — can dissolve that paralysis in a way that craft advice rarely does. It makes the novel feel real and finishable for the first time.
+
+But it isn't limited to beginners. If you want to know what the tool actually does, generate one novel from a premise you care about and read what comes back. The plot summary alone — the logline it constructs, the character flaws it assigns, where it takes your story in three acts — is worth the experience regardless of whether you use the draft itself.
+
+> The voice, the sentences, the details that make a story feel true — that's still yours. Novel Genie gives you the structure and the raw material. What you build from it is the writing.

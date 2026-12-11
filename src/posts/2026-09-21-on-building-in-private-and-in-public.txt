@@ -1,0 +1,35 @@
+title: On building in private and in public
+date: 2026-09-21T18:30:00+08:00
+path: /2026/09/on-building-in-private-and-in-public.html
+
+Nobody gets good at anything in front of an audience. That's the part we conveniently forget when we admire someone's finished work — the polished video, the clean codebase, the book that reads like it was always meant to exist. Expertise doesn't happen in the moment it's witnessed. It happens earlier, alone, in the repetitions nobody saw.
+
+---
+
+## Where Real Feedback Comes From
+
+But skill alone isn't enough. You need feedback, and feedback usually requires the right people — someone who actually knows the craft, who can tell you not just that something is wrong, but why, and what to do instead. That kind of feedback is rare. Most people around us are kind, not accurate. They'll tell you it's good because they love you, not because it is.
+
+This is where the market becomes useful in a way that flatters no one. Put something out, and the response is unmistakably honest. Silence is an answer. Ignored posts are an answer. A product nobody buys is an answer. It's a harsher teacher than any mentor, but it doesn't lie, and it doesn't soften things for your feelings.
+
+Naval Ravikant put it simply: <em>"It's not 10,000 hours, it's 10,000 iterations."</em> That's the arena, basically. Not a dramatic, one-time leap, but a long series of small, visible misses you have to keep showing up for.
+
+---
+
+## Building in Public, Carefully
+
+So the instinct to "build in public" is right, but it needs a boundary. Not every stage of skill-building belongs in front of an audience. The early, ugly repetitions — the ones where you're still finding your hands — are better done quietly. Building skills in public appropriately means knowing which parts are rehearsal and which parts are the performance.
+
+Once something is actually ready to be judged, though, share it. Outputs, not process — put the finished thing where people can react to it. That's where the real feedback loop closes: you make something, the world responds, and you adjust based on what's true instead of what's comfortable.
+
+---
+
+## Letting It Take the Time It Takes
+
+None of this compresses. Skills develop gradually, in layers, through cycles of private effort and public exposure repeated more times than feels reasonable. There's no shortcut that skips the reps or the discomfort of being seen before you're ready.
+
+The only real compass through all of it is curiosity. Follow what actually pulls at your attention, not what looks impressive from the outside. It's the one thing that survives all the silence, all the ignored posts, all the slow years before anyone notices.
+
+> Build in private. Share it in public. Let the market tell you the truth. Then go back and build some more.
+
+That's the loop, as far as I can tell.
